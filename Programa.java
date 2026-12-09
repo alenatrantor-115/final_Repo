@@ -8,5 +8,9 @@ public class Programa {
         int n1 = eyes.nextInt();
         int n2 = eyes.nextInt();
         eyes.close();
+
+        //segunda parte de programa
+        int n = n1 + n2;
+        System.out.println(n);
     }
 }
